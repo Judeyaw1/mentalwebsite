@@ -17,16 +17,16 @@ export default function HeroSection() {
             <div className="space-y-4">
               <Badge className="inline-flex items-center space-x-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
                 <Star className="h-4 w-4" />
-                <span>Trusted by 10,000+ patients</span>
+                <span>Trusted by 5,000+ clients in recovery</span>
               </Badge>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-800 leading-tight">
-                Your Health,{" "}
-                <span className="text-primary">Our Priority</span>
+                Your Recovery,{" "}
+                <span className="text-primary">Our Mission</span>
               </h1>
               
               <p className="text-xl text-slate-600 leading-relaxed">
-                Experience comprehensive healthcare with our team of expert physicians and cutting-edge medical technology. Your wellness journey starts here.
+                Comprehensive dual diagnosis treatment for mental health and substance use disorders. Evidence-based programs for lasting recovery and wellness.
               </p>
             </div>
 
@@ -35,14 +35,14 @@ export default function HeroSection() {
                 size="lg"
                 className="bg-primary text-white px-8 py-4 rounded-full font-semibold hover:bg-emerald-600 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
               >
-                Schedule Consultation
+                Start Your Recovery
               </Button>
               <Button 
                 variant="outline"
                 size="lg"
                 className="border-2 border-slate-300 text-slate-700 px-8 py-4 rounded-full font-semibold hover:border-primary hover:text-primary transition-all duration-300"
               >
-                Learn More
+                Free Assessment
               </Button>
             </div>
 
@@ -52,12 +52,12 @@ export default function HeroSection() {
                 <div className="text-sm text-slate-600">Years Experience</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary">50+</div>
-                <div className="text-sm text-slate-600">Expert Doctors</div>
+                <div className="text-2xl font-bold text-primary">95%</div>
+                <div className="text-sm text-slate-600">Success Rate</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl font-bold text-primary">24/7</div>
-                <div className="text-sm text-slate-600">Emergency Care</div>
+                <div className="text-sm text-slate-600">Crisis Support</div>
               </div>
             </div>
           </motion.div>
@@ -86,7 +86,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <div className="font-semibold text-sm">Dr. Sarah Johnson</div>
-                  <div className="text-xs text-slate-500">Cardiologist</div>
+                  <div className="text-xs text-slate-500">Licensed Therapist</div>
                 </div>
               </div>
             </motion.div>

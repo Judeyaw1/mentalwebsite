@@ -13,39 +13,39 @@ import {
 
 const services = [
   {
-    icon: Stethoscope,
-    title: "General Medicine",
-    description: "Comprehensive primary care services including routine check-ups, preventive care, and treatment of common illnesses.",
-    color: "primary",
-  },
-  {
-    icon: Heart,
-    title: "Cardiology",
-    description: "Advanced cardiac care including ECG, echocardiography, and specialized treatment for heart conditions.",
-    color: "blue",
-  },
-  {
     icon: Brain,
-    title: "Neurology",
-    description: "Expert neurological care for conditions affecting the brain, spinal cord, and nervous system.",
-    color: "cyan",
-  },
-  {
-    icon: Scan,
-    title: "Diagnostic Imaging",
-    description: "State-of-the-art imaging services including MRI, CT scans, ultrasound, and X-ray diagnostics.",
+    title: "Dual Diagnosis Treatment",
+    description: "Comprehensive treatment for co-occurring mental health and substance use disorders with integrated therapeutic approaches.",
     color: "primary",
   },
   {
     icon: Users,
-    title: "Family Medicine",
-    description: "Comprehensive care for patients of all ages, from newborns to seniors, with a focus on preventive medicine.",
+    title: "Outpatient Programs",
+    description: "Flexible treatment options including intensive outpatient programs (IOP) and partial hospitalization programs (PHP).",
+    color: "blue",
+  },
+  {
+    icon: Heart,
+    title: "Residential Treatment",
+    description: "24/7 supervised care in a structured environment with comprehensive medical and therapeutic support.",
+    color: "cyan",
+  },
+  {
+    icon: Stethoscope,
+    title: "Medical Detox",
+    description: "Safe, medically supervised detoxification process with 24-hour medical monitoring and comfort medications.",
+    color: "primary",
+  },
+  {
+    icon: Scan,
+    title: "Mental Health Services",
+    description: "Individual and group therapy for depression, anxiety, PTSD, bipolar disorder, and other mental health conditions.",
     color: "blue",
   },
   {
     icon: Ambulance,
-    title: "Emergency Care",
-    description: "24/7 emergency medical services with rapid response times and life-saving interventions.",
+    title: "Crisis Intervention",
+    description: "24/7 crisis support and emergency response services for individuals experiencing mental health or substance use crises.",
     color: "cyan",
   },
 ];
@@ -64,10 +64,10 @@ export default function ServicesSection() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
-            Our Medical Services
+            Our Treatment Programs
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Comprehensive healthcare solutions tailored to your needs with state-of-the-art facilities and expert medical professionals.
+            Evidence-based treatment programs designed to address both mental health and substance use disorders for comprehensive recovery.
           </p>
         </motion.div>
 

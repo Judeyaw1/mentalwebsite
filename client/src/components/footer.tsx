@@ -11,12 +11,12 @@ const quickLinks = [
 ];
 
 const services = [
-  { label: "General Medicine", href: "#" },
-  { label: "Cardiology", href: "#" },
-  { label: "Neurology", href: "#" },
-  { label: "Diagnostic Imaging", href: "#" },
-  { label: "Family Medicine", href: "#" },
-  { label: "Emergency Care", href: "#" },
+  { label: "Dual Diagnosis Treatment", href: "#" },
+  { label: "Outpatient Programs", href: "#" },
+  { label: "Residential Treatment", href: "#" },
+  { label: "Medical Detox", href: "#" },
+  { label: "Mental Health Services", href: "#" },
+  { label: "Crisis Intervention", href: "#" },
 ];
 
 export default function Footer() {
@@ -43,10 +43,10 @@ export default function Footer() {
               <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
                 <Heart className="h-4 w-4 text-white" />
               </div>
-              <span className="text-xl font-bold">HealthCare Plus</span>
+              <span className="text-xl font-bold">Renewal Recovery</span>
             </div>
             <p className="text-slate-300 text-sm leading-relaxed">
-              Your trusted healthcare partner, providing comprehensive medical services with compassion and excellence for over 15 years.
+              Your trusted recovery partner, providing comprehensive dual diagnosis treatment with compassion and evidence-based care for over 15 years.
             </p>
             <div className="flex space-x-4">
               <Button variant="ghost" size="icon" className="text-slate-400 hover:text-primary">
@@ -124,7 +124,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-2">
                 <Clock className="h-4 w-4 text-primary flex-shrink-0" />
-                <span className="text-slate-300">24/7 Emergency Care</span>
+                <span className="text-slate-300">24/7 Crisis Support</span>
               </div>
             </div>
           </div>

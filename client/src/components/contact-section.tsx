@@ -137,10 +137,10 @@ export default function ContactSection() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
-            Get In Touch
+            Start Your Recovery Journey
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Ready to start your health journey? Contact us today to schedule a consultation or learn more about our services.
+            Take the first step towards healing. Contact us today for a confidential assessment or to learn more about our dual diagnosis treatment programs.
           </p>
         </motion.div>
 
@@ -298,12 +298,12 @@ export default function ContactSection() {
                           </SelectTrigger>
                         </FormControl>
                         <SelectContent>
-                          <SelectItem value="general">General Medicine</SelectItem>
-                          <SelectItem value="cardiology">Cardiology</SelectItem>
-                          <SelectItem value="neurology">Neurology</SelectItem>
-                          <SelectItem value="imaging">Diagnostic Imaging</SelectItem>
-                          <SelectItem value="family">Family Medicine</SelectItem>
-                          <SelectItem value="emergency">Emergency Care</SelectItem>
+                          <SelectItem value="dual-diagnosis">Dual Diagnosis Treatment</SelectItem>
+                          <SelectItem value="outpatient">Outpatient Programs</SelectItem>
+                          <SelectItem value="residential">Residential Treatment</SelectItem>
+                          <SelectItem value="detox">Medical Detox</SelectItem>
+                          <SelectItem value="mental-health">Mental Health Services</SelectItem>
+                          <SelectItem value="crisis">Crisis Intervention</SelectItem>
                         </SelectContent>
                       </Select>
                       <FormMessage />

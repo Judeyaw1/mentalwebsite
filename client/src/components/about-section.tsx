@@ -7,20 +7,20 @@ import TeamMemberCard from "@/components/ui/team-member-card";
 const features = [
   {
     icon: Award,
-    title: "Expert Medical Team",
-    description: "Our board-certified physicians bring decades of experience and specialized expertise to your care.",
+    title: "Licensed Professionals",
+    description: "Our team includes licensed therapists, addiction counselors, and medical professionals with specialized training in dual diagnosis treatment.",
     color: "primary",
   },
   {
     icon: Shield,
-    title: "Advanced Technology", 
-    description: "State-of-the-art medical equipment and innovative treatment methods for accurate diagnosis and effective care.",
+    title: "Evidence-Based Treatment", 
+    description: "We use proven therapeutic modalities including CBT, DBT, trauma-informed care, and medication-assisted treatment for optimal outcomes.",
     color: "blue",
   },
   {
     icon: Clock,
-    title: "24/7 Availability",
-    description: "Round-the-clock emergency services and telemedicine consultations for your convenience and peace of mind.",
+    title: "24/7 Crisis Support",
+    description: "Round-the-clock crisis intervention and support services ensure you're never alone during challenging moments in recovery.",
     color: "cyan",
   },
 ];
@@ -28,22 +28,22 @@ const features = [
 const teamMembers = [
   {
     name: "Dr. Sarah Johnson",
-    role: "Chief Cardiologist",
-    description: "15+ years of experience in cardiovascular medicine and cardiac surgery.",
+    role: "Clinical Director",
+    description: "15+ years of experience in dual diagnosis treatment and addiction medicine with specialized training in trauma therapy.",
     image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400",
     color: "primary",
   },
   {
     name: "Dr. Michael Chen",
-    role: "Neurologist",
-    description: "Specialist in neurodegenerative diseases and advanced neurological treatments.",
+    role: "Psychiatrist",
+    description: "Board-certified psychiatrist specializing in addiction psychiatry and medication-assisted treatment for dual diagnosis patients.",
     image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400",
     color: "blue",
   },
   {
     name: "Dr. Emily Rodriguez",
-    role: "Family Medicine",
-    description: "Comprehensive family care with focus on preventive medicine and patient education.",
+    role: "Licensed Therapist",
+    description: "Licensed clinical social worker with expertise in cognitive behavioral therapy and dialectical behavior therapy for substance use disorders.",
     image: "https://images.unsplash.com/photo-1594824378871-7f45c0b5fe8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400",
     color: "cyan",
   },
@@ -67,10 +67,10 @@ export default function AboutSection() {
           >
             <div className="space-y-4">
               <h2 className="text-3xl sm:text-4xl font-bold text-slate-800">
-                Why Choose HealthCare Plus?
+                Why Choose Renewal Recovery?
               </h2>
               <p className="text-xl text-slate-600">
-                We're committed to providing exceptional healthcare services with a patient-centered approach that puts your well-being first.
+                We're committed to providing compassionate, evidence-based treatment that addresses the whole person - mind, body, and spirit.
               </p>
             </div>
 
@@ -144,10 +144,10 @@ export default function AboutSection() {
             className="text-center mb-16"
           >
             <h3 className="text-3xl font-bold text-slate-800 mb-4">
-              Meet Our Medical Team
+              Meet Our Clinical Team
             </h3>
             <p className="text-xl text-slate-600">
-              Our dedicated professionals are here to provide you with the best possible care.
+              Our compassionate professionals are dedicated to guiding you through every step of your recovery journey.
             </p>
           </motion.div>
 

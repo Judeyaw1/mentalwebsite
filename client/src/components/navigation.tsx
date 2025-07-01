@@ -52,7 +52,7 @@ export default function Navigation() {
             <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
               <Heart className="h-4 w-4 text-white" />
             </div>
-            <span className="text-xl font-bold text-slate-800">HealthCare Plus</span>
+            <span className="text-xl font-bold text-slate-800">Renewal Recovery</span>
           </div>
 
           {/* Desktop Navigation */}
@@ -67,7 +67,7 @@ export default function Navigation() {
               </button>
             ))}
             <Button className="bg-primary hover:bg-emerald-600 text-white px-6 py-2 rounded-full transition-all duration-300 transform hover:scale-105">
-              Book Appointment
+              Get Help Now
             </Button>
           </div>
 
@@ -91,7 +91,7 @@ export default function Navigation() {
                     </button>
                   ))}
                   <Button className="bg-primary hover:bg-emerald-600 text-white w-full mt-4">
-                    Book Appointment
+                    Get Help Now
                   </Button>
                 </div>
               </SheetContent>
