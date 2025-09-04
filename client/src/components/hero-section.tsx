@@ -2,10 +2,17 @@ import { motion } from "framer-motion";
 import { Star, UserCheck, Clock, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { scrollToSection } from "@/lib/utils";
+import Autoplay from "embla-carousel-autoplay";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from "@/components/ui/carousel";
 
 export default function HeroSection() {
   return (
-    <section id="home" className="pt-16 min-h-screen flex items-center bg-gradient-to-br from-slate-50 to-emerald-50">
+    <section id="home" className="pt-16 min-h-screen flex items-center bg-gradient-to-br from-slate-50/90 to-emerald-50/90 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <motion.div
@@ -21,18 +28,19 @@ export default function HeroSection() {
               </Badge>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-800 leading-tight">
-                Your Recovery,{" "}
-                <span className="text-primary">Our Mission</span>
+                New Life,{" "}
+                <span className="text-primary">The New Beginning In Recovery</span>
               </h1>
               
               <p className="text-xl text-slate-600 leading-relaxed">
-                Comprehensive dual diagnosis treatment for mental health and substance use disorders. Evidence-based programs for lasting recovery and wellness.
+              New Life Recovery Center is a behavioral health and substance use treatment center based in Baltimore, Maryland. The organization is focused on helping individuals recover from addiction and co-occurring mental health disorders by offering a full spectrum of care—from early intervention to residential and outpatient treatment.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg"
+                onClick={() => scrollToSection('#contact')}
                 className="bg-primary text-white px-8 py-4 rounded-full font-semibold hover:bg-emerald-600 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
               >
                 Start Your Recovery
@@ -40,6 +48,7 @@ export default function HeroSection() {
               <Button 
                 variant="outline"
                 size="lg"
+                onClick={() => scrollToSection('#wellness')}
                 className="border-2 border-slate-300 text-slate-700 px-8 py-4 rounded-full font-semibold hover:border-primary hover:text-primary transition-all duration-300"
               >
                 Free Assessment
@@ -68,11 +77,42 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative"
           >
-            <img
-              src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-              alt="Healthcare professional with patient"
-              className="rounded-2xl shadow-2xl w-full"
-            />
+            <Carousel 
+              className="w-full"
+              opts={{
+                loop: true,
+              }}
+              plugins={[
+                Autoplay({
+                  delay: 5000,
+                  stopOnInteraction: false,
+                }),
+              ]}
+            >
+              <CarouselContent>
+                <CarouselItem>
+                  <img
+                    src="https://images.unsplash.com/photo-1604881991720-f91add269bed?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Healthcare professional with patient"
+                    className="rounded-2xl shadow-2xl w-full h-96 object-cover"
+                  />
+                </CarouselItem>
+                <CarouselItem>
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1663076437148-eec1d5cf0e2f?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Supportive hands"
+                    className="rounded-2xl shadow-2xl w-full h-96 object-cover"
+                  />
+                </CarouselItem>
+                <CarouselItem>
+                  <img
+                    src="https://images.unsplash.com/photo-1456162018889-1d2b969f7084?q=80&w=1473&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Nature and wellness"
+                    className="rounded-2xl shadow-2xl w-full h-96 object-cover"
+                  />
+                </CarouselItem>
+              </CarouselContent>
+            </Carousel>
 
             {/* Floating Cards */}
             <motion.div
@@ -83,10 +123,6 @@ export default function HeroSection() {
               <div className="flex items-center space-x-3">
                 <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
                   <UserCheck className="h-5 w-5 text-primary" />
-                </div>
-                <div>
-                  <div className="font-semibold text-sm">Dr. Sarah Johnson</div>
-                  <div className="text-xs text-slate-500">Licensed Therapist</div>
                 </div>
               </div>
             </motion.div>
@@ -99,10 +135,6 @@ export default function HeroSection() {
               <div className="flex items-center space-x-3">
                 <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
                   <Clock className="h-5 w-5 text-blue-600" />
-                </div>
-                <div>
-                  <div className="font-semibold text-sm">Heart Rate</div>
-                  <div className="text-xs text-slate-500">72 BPM - Normal</div>
                 </div>
               </div>
             </motion.div>

@@ -24,7 +24,7 @@ export default function Footer() {
     if (href.startsWith("#")) {
       const element = document.querySelector(href);
       if (element) {
-        const offsetTop = element.offsetTop - 80;
+        const offsetTop = (element as HTMLElement).offsetTop - 80;
         window.scrollTo({
           top: offsetTop,
           behavior: "smooth",
@@ -40,9 +40,7 @@ export default function Footer() {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-                <Heart className="h-4 w-4 text-white" />
-              </div>
+              <img src="/logo.png" alt="Renewal Recovery Logo" className="h-10 w-10 object-contain" />
               <span className="text-xl font-bold">Renewal Recovery</span>
             </div>
             <p className="text-slate-300 text-sm leading-relaxed">

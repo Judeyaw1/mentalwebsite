@@ -8,29 +8,34 @@ const features = [
   {
     icon: Award,
     title: "Licensed Professionals",
-    description: "Our team includes licensed therapists, addiction counselors, and medical professionals with specialized training in dual diagnosis treatment.",
-    color: "primary",
+    description: "Accreditation: We are a dually accredited program with a 72% retention rate in Baltimore City.",
   },
   {
     icon: Shield,
     title: "Evidence-Based Treatment", 
-    description: "We use proven therapeutic modalities including CBT, DBT, trauma-informed care, and medication-assisted treatment for optimal outcomes.",
+    description: "Intake : We have a 24-hour intake line as well as   weekends and holidays. Mobile COVID testing: We have mobile.  COVID-19 testing for our clients every 14 days.",
     color: "blue",
   },
   {
     icon: Clock,
     title: "24/7 Crisis Support",
-    description: "Round-the-clock crisis intervention and support services ensure you're never alone during challenging moments in recovery.",
+    description: "We provide different levels of care Level 1 - outpatient services Level 2 - Intensive outpatient/partial hospitalization Level 3 - Residential/Inpatient services",
     color: "cyan",
   },
 ];
 
-const teamMembers = [
+const teamMembers: Array<{
+  name: string;
+  role: string;
+  description: string;
+  image: string;
+  color: "primary" | "blue" | "cyan";
+}> = [
   {
-    name: "Dr. Sarah Johnson",
-    role: "Clinical Director",
-    description: "15+ years of experience in dual diagnosis treatment and addiction medicine with specialized training in trauma therapy.",
-    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400",
+    name: "Vennieth L. McCormick",
+    role: "Founder/Executive Director",
+    description: " For more than 2 decades I have had a front row seat to the devastation caused by substance abuse and addiction. I have witnessed the personal destruction and devastation to families, and unfortunately, the demoralization many individuals experience because of recovery programs that fail to rehabilitate.  Our \"NewLife Recovery\" program was founded because our team believe that real – permanent recovery is possible. My testimony is that recovery results in new life!",
+    image: "https://www.newliferecoverycenter.org/wp-content/uploads/2024/03/Vennieth-McCormick-1.jpg",
     color: "primary",
   },
   {
@@ -56,7 +61,7 @@ export default function AboutSection() {
   const teamInView = useInView(teamRef, { once: true, margin: "-100px" });
 
   return (
-    <section id="about" className="py-20 bg-slate-50">
+    <section id="about" className="py-20 bg-slate-50/90 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div ref={ref} className="grid lg:grid-cols-2 gap-16 items-center">
           <motion.div
@@ -70,7 +75,7 @@ export default function AboutSection() {
                 Why Choose Renewal Recovery?
               </h2>
               <p className="text-xl text-slate-600">
-                We're committed to providing compassionate, evidence-based treatment that addresses the whole person - mind, body, and spirit.
+              We believe that authenticity, openness, honesty, responsibility, and the right support are key elements to building strong, long-lasting relationships and partnerships. And this is always true  in our team, with our staff or with our clients - we always go the extra mile and never give up.
               </p>
             </div>
 
@@ -110,7 +115,7 @@ export default function AboutSection() {
             className="relative"
           >
             <img
-              src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+              src="https://plus.unsplash.com/premium_photo-1663054303713-a72e35a012f6?q=80&w=1458&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
               alt="Modern medical facility"
               className="rounded-2xl shadow-xl w-full"
             />

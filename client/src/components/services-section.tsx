@@ -11,7 +11,12 @@ import {
   Ambulance 
 } from "lucide-react";
 
-const services = [
+const services: Array<{
+  icon: any;
+  title: string;
+  description: string;
+  color: "primary" | "blue" | "cyan";
+}> = [
   {
     icon: Brain,
     title: "Dual Diagnosis Treatment",
@@ -55,7 +60,7 @@ export default function ServicesSection() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="services" className="py-20 bg-white">
+    <section id="services" className="py-20 bg-white/90 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 50 }}

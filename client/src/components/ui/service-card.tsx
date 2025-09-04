@@ -9,6 +9,20 @@ interface ServiceCardProps {
   color: "primary" | "blue" | "cyan";
 }
 
+// Helper to create a section id from the title
+function getSectionId(title: string) {
+  return title
+    .toLowerCase()
+    .replace(/\s+/g, '-')
+    .replace(/[^a-z0-9\-]/g, '')
+    .replace('dual-diagnosis-treatment', 'dual-diagnosis')
+    .replace('outpatient-programs', 'outpatient')
+    .replace('residential-treatment', 'residential')
+    .replace('medical-detox', 'detox')
+    .replace('mental-health-services', 'mental-health')
+    .replace('crisis-intervention', 'crisis');
+}
+
 export default function ServiceCard({ icon: Icon, title, description, color }: ServiceCardProps) {
   const colorClasses = {
     primary: {
@@ -29,6 +43,7 @@ export default function ServiceCard({ icon: Icon, title, description, color }: S
   };
 
   const colors = colorClasses[color];
+  const sectionId = getSectionId(title);
 
   return (
     <motion.div
@@ -44,13 +59,13 @@ export default function ServiceCard({ icon: Icon, title, description, color }: S
       
       <p className="text-slate-600 mb-6 leading-relaxed">{description}</p>
       
-      <Button
-        variant="ghost"
-        className={`${colors.buttonColor} font-semibold transition-colors flex items-center space-x-2 p-0 h-auto`}
+      <a
+        href={`/services#${sectionId}`}
+        className={`${colors.buttonColor} font-semibold transition-colors flex items-center space-x-2 p-0 h-auto underline`}
       >
         <span>Learn More</span>
         <ArrowRight className="h-4 w-4" />
-      </Button>
+      </a>
     </motion.div>
   );
 }

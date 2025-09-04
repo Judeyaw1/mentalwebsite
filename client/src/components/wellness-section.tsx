@@ -13,10 +13,15 @@ import {
   Users
 } from "lucide-react";
 
-const wellnessTips = [
+const wellnessTips: Array<{
+  icon: any;
+  title: string;
+  description: string;
+  color: "primary" | "blue" | "cyan" | "emerald" | "purple";
+}> = [
   {
     icon: Brain,
-    title: "Daily Mindfulness Practice",
+    title: "Daily Mindfulnes Practice",
     description: "Incorporate meditation, deep breathing, or grounding exercises into your routine to manage stress and prevent relapse triggers.",
     color: "primary",
   },
@@ -59,7 +64,7 @@ export default function WellnessSection() {
   const calculatorInView = useInView(calculatorRef, { once: true, margin: "-100px" });
 
   return (
-    <section id="wellness" className="py-20 bg-white">
+    <section id="wellness" className="py-20 bg-white/90 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
